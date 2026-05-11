@@ -1,0 +1,17 @@
+[package]
+name = "rlsp-yaml-zed"
+version = "0.0.1"
+edition = "2021"
+description = "Zed extension for rlsp-yaml YAML language server"
+authors = ["Kirill Semenov"]
+repository = "https://github.com/chdalski/rlsp"
+license = "MIT"
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7"
+serde_json = "1"

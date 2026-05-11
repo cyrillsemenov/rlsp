@@ -56,7 +56,7 @@ integration.
 
 - [x] Clarify requirements with user
 - [x] Read VS Code extension structure and release CI
-- [ ] Implement Zed extension crate (Task 1)
+- [x] Implement Zed extension crate (Task 1)
 - [ ] Write documentation (Task 2)
 - [ ] Add CI workflow (Task 3)
 
@@ -92,6 +92,8 @@ compiles to a WASM cdylib.
   unsupported platform/arch combinations).
 - Initialization options JSON contains all 19 keys listed in Context, with correct
   default values matching `config.ts`.
+
+**Commit:** 55ef0af65ae8a8497f8b2d8994ea46349ac803f0
 
 ### Task 2: Documentation
 
