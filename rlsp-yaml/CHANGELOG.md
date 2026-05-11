@@ -1,6 +1,26 @@
 # Changelog
 
 
+## [0.11.1] - 2026-05-11
+
+### Bug Fixes
+
+- Add schema_version to Zed extension.toml (63c68ed)
+
+### Documentation
+
+- Add Zed extension documentation (9c287bd)
+
+### Features
+
+- Mark error types non_exhaustive (90e5b7c)
+- Map InvalidCharacter errors to distinct LSP diagnostic code (ce9f439)
+- Block-to-flow handles nested collections (5dfb268)
+- Extend string_to_block_scalar to sequence items (af42644)
+- Add "Convert to block scalar (folded)" code action (b65a661)
+- Suppress block-to-flow action under enforce-block policy (8e12e69)
+- Add Zed editor extension (56338d8)
+
 ## [0.11.0] - 2026-05-05
 
 ### Bug Fixes
