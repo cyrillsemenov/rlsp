@@ -58,7 +58,7 @@ integration.
 - [x] Read VS Code extension structure and release CI
 - [x] Implement Zed extension crate (Task 1)
 - [x] Write documentation (Task 2)
-- [ ] Add CI workflow (Task 3)
+- [x] Add CI workflow (Task 3)
 
 ## Tasks
 
@@ -140,6 +140,8 @@ Add a GitHub Actions workflow that verifies the Zed extension compiles.
 - Workflow triggers on the correct path filter and on `workflow_dispatch`.
 - All jobs have explicit `permissions:` blocks.
 - Action versions are consistent with the other workflows in `.github/workflows/`.
+
+**Commit:** ea1a124beac3acd683c257947f41577d9116215f
 
 ## Decisions
 
