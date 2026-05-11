@@ -31,6 +31,15 @@ corresponding plan file under `.ai/plans/`.
 
 ---
 
+### Zed Extension [completed]
+
+**Description:** Zed editor support via a dedicated extension — install from the Zed marketplace; the `rlsp-yaml` binary downloads automatically on first use, no manual binary installation required.
+**Complexity:** Low
+**Comment:** Extension wires rlsp-yaml as the YAML language server for Zed via the Zed extension API. Downloads the latest release binary from GitHub Releases on first use.
+**Tier:** 1
+
+---
+
 ### Block-to-Flow Code Action Handles Nested Collections [completed]
 
 **Description:** The "Convert block to flow style" code action now handles block collections that contain nested block collections — previously these inputs were silently skipped with no action offered. Supported shapes include: block mapping containing a block mapping value (`outer: {inner: {a: 1}}`), block sequence whose items are block mappings (the Kubernetes `containers:` shape: `containers: [{name: web, image: nginx}, {name: db, image: postgres}]`), block sequence whose items are block sequences, and arbitrarily deep nesting across all combinations. Anchors and tags on inner nested collections are preserved in the flow output.

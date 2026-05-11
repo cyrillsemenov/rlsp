@@ -57,7 +57,7 @@ integration.
 - [x] Clarify requirements with user
 - [x] Read VS Code extension structure and release CI
 - [x] Implement Zed extension crate (Task 1)
-- [ ] Write documentation (Task 2)
+- [x] Write documentation (Task 2)
 - [ ] Add CI workflow (Task 3)
 
 ## Tasks
@@ -118,6 +118,8 @@ Update documentation to reflect the new Zed integration.
   section.
 - `feature-log.md` has a new entry for Zed integration.
 - `CLAUDE.md` Components table includes the `rlsp-yaml/integrations/zed/` row.
+
+**Commit:** 2d631d84d601c500a2ffaadc2ef16056ada27d7a
 
 ### Task 3: CI workflow
 

@@ -34,6 +34,7 @@ pnpm run format    # check formatting (prettier)
 | `rlsp-fmt/` | Generic Wadler-Lindig pretty-printing engine |
 | `rlsp-yaml/` | YAML language server |
 | `rlsp-yaml/integrations/vscode/` | VS Code extension for rlsp-yaml |
+| `rlsp-yaml/integrations/zed/` | Zed extension for rlsp-yaml |
 | `rlsp-yaml-parser/` | Spec-faithful streaming YAML 1.2 parser |
 
 ## Conventions
@@ -83,7 +84,7 @@ Formatter settings flow through three locations that must stay in sync:
 
 | Source of truth | Consumers | Sync when |
 |----------------|-----------|-----------|
-| `YamlFormatOptions` in `formatter.rs` | VS Code `package.json` + `config.ts`, fixture files in `tests/fixtures/formatter/` | Any setting added, renamed, or removed |
+| `YamlFormatOptions` in `formatter.rs` | VS Code `package.json` + `config.ts`, Zed `lib.rs` initialization options, fixture files in `tests/fixtures/formatter/` | Any setting added, renamed, or removed |
 
 ## References
 

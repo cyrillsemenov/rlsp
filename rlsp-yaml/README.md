@@ -76,37 +76,7 @@ language-servers = ["rlsp-yaml"]
 
 ### Zed
 
-Add to Zed settings (`~/.config/zed/settings.json` or project `.zed/settings.json`):
-
-```json
-{
-  "lsp": {
-    "rlsp-yaml": {
-      "binary": {
-        "path": "/path/to/rlsp-yaml"
-      },
-      "initialization_options": {
-        "customTags": ["!include", "!ref"],
-        "keyOrdering": false,
-        "kubernetesVersion": "master",
-        "schemaStore": true,
-        "formatValidation": true,
-        "formatPrintWidth": 80,
-        "formatSingleQuote": false,
-        "formatPreserveQuotes": false,
-        "schemas": {
-          "https://json.schemastore.org/github-workflow": ".github/workflows/*.yml"
-        }
-      }
-    }
-  },
-  "languages": {
-    "YAML": {
-      "language_servers": ["rlsp-yaml"]
-    }
-  }
-}
-```
+A dedicated extension is available at [`integrations/zed/`](integrations/zed/). It downloads the `rlsp-yaml` binary automatically on first use — no manual setup required. Install from the Zed extension marketplace: open the command palette, run **zed: extensions**, and search for **rlsp-yaml**.
 
 ## Features
 
